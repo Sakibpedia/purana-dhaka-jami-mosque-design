@@ -1,0 +1,38 @@
+FREE AND OPEN SOURCE ALTERNATIVES USED FOR THIS DESIGN
+
+DESIGNER: S M NAZMUZ SAKIB
+All alternative software is installed on drive E.
+
+WHICH TOOL REPLACED WHICH PROGRAM
+
+AutoCAD and AutoCAD LT were replaced by LibreCAD 2.2.1 and FreeCAD 1.1.4. They produced the DWG, DXF, PDF and FCStd files.
+
+ETABS was replaced by OpenSeesPy 3.8 running under Python 3.12. The model file is Analysis/OpenSees_Model.py and the results are in Analysis/OpenSees_Results.csv.
+
+SAP2000 was replaced by OpenSeesPy 3.8 together with FreeCAD FEM. These use the same model deck and the CalculiX input file.
+
+STAAD.Pro was replaced by CalculiX 2.22, which is bundled inside FreeCAD, and by OpenSees. The STAAD command deck, the CalculiX deck and both result files are in the Analysis folder.
+
+CSI SAFE was replaced by a FreeCAD FEM and CalculiX slab and footing idealisation. The text deck is Analysis/SAFE_Model.f2k and the executed finite element deck is Analysis/CalculiX_Model.inp.
+
+Revit and Tekla Structures were replaced by FreeCAD BIM with IfcOpenShell 0.8.4. The files are 12_Model.ifc and 13_BIM_Geometry.ifc. The second file contains real extruded geometry for slabs, walls, columns, the dome drum and the minaret.
+
+Navisworks Manage was replaced by an IfcOpenShell bounding box clash script. The results are Analysis/Clash_Report.csv and Analysis/Clash_Report.html.
+
+INSTALLED LOCATIONS
+
+LibreCAD: E:\CAD_Tools\LibreCAD_App\LibreCAD.exe
+FreeCAD 1.1.4, including FEM, BIM and ccx.exe: E:\CAD_Tools\FreeCAD\FreeCAD_1.1.4-Windows-x86_64-py311\
+Python 3.12, required by the OpenSees binary: E:\CAD_Tools\Python312\python.exe
+OpenSeesPy 3.8: installed inside Python 3.12 and copied into E:\CAD_Tools\pylibs
+7-Zip, LibreDWG and IfcOpenShell: under E:\CAD_Tools\
+
+ANALYSIS RUNS
+
+CalculiX 2.22 ran a 20 node, 51 member three dimensional beam frame. Wind load of 3 kN and gravity load of 15 kN were applied at each roof node. Results are in Analysis/CalculiX_Results.csv and the deck is Analysis/CalculiX_Model.inp.
+
+OpenSeesPy 3.8 ran the same 20 column grid with elastic beam column elements and geometric transformations. Results are in Analysis/OpenSees_Results.csv.
+
+An independent stiffness and modal check using NumPy is in Analysis_3D_Results.csv. The first three periods are about 0.237 seconds.
+
+All these models are preliminary concept models. They are not signed designs and still need review by a licensed engineer.

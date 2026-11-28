@@ -1,0 +1,45 @@
+Element A,Element B,Overlap X m,Overlap Y m,Overlap Z m,Class
+Hall Floor Slab,Column 8.0 -8.0,0.2,0.2,0.15,INTENTIONAL (embedded)
+Hall Floor Slab,Column 8.0 -4.5,0.2,0.4,0.15,INTENTIONAL (embedded)
+Hall Floor Slab,Column 8.0 4.5,0.2,0.4,0.15,INTENTIONAL (embedded)
+Hall Floor Slab,Column 8.0 8.0,0.2,0.2,0.15,INTENTIONAL (embedded)
+Hall Floor Slab,Column 12.5 -8.0,0.4,0.2,0.15,INTENTIONAL (embedded)
+Hall Floor Slab,Column 12.5 -4.5,0.45,0.45,0.15,INTENTIONAL (embedded)
+Hall Floor Slab,Column 12.5 4.5,0.45,0.45,0.15,INTENTIONAL (embedded)
+Hall Floor Slab,Column 12.5 8.0,0.4,0.2,0.15,INTENTIONAL (embedded)
+Hall Floor Slab,Column 16.5 -8.0,0.4,0.2,0.15,INTENTIONAL (embedded)
+Hall Floor Slab,Column 16.5 -4.5,0.45,0.45,0.15,INTENTIONAL (embedded)
+Hall Floor Slab,Column 16.5 4.5,0.45,0.45,0.15,INTENTIONAL (embedded)
+Hall Floor Slab,Column 16.5 8.0,0.4,0.2,0.15,INTENTIONAL (embedded)
+Hall Floor Slab,Column 20.5 -8.0,0.4,0.2,0.15,INTENTIONAL (embedded)
+Hall Floor Slab,Column 20.5 -4.5,0.45,0.45,0.15,INTENTIONAL (embedded)
+Hall Floor Slab,Column 20.5 4.5,0.45,0.45,0.15,INTENTIONAL (embedded)
+Hall Floor Slab,Column 20.5 8.0,0.4,0.2,0.15,INTENTIONAL (embedded)
+Hall Floor Slab,Column 22.0 -8.0,0.2,0.2,0.15,INTENTIONAL (embedded)
+Hall Floor Slab,Column 22.0 -4.5,0.2,0.4,0.15,INTENTIONAL (embedded)
+Hall Floor Slab,Column 22.0 4.5,0.2,0.4,0.15,INTENTIONAL (embedded)
+Hall Floor Slab,Column 22.0 8.0,0.2,0.2,0.15,INTENTIONAL (embedded)
+Courtyard Paving,Wudu Block,5,3.5,0.15,REVIEW
+Courtyard Paving,Toilet Block,4,3,0.15,REVIEW
+Courtyard Paving,Column 8.0 -8.0,0.2,0.2,0.15,REVIEW
+Courtyard Paving,Column 8.0 -4.5,0.2,0.4,0.15,REVIEW
+Courtyard Paving,Column 8.0 4.5,0.2,0.4,0.15,REVIEW
+Courtyard Paving,Column 8.0 8.0,0.2,0.2,0.15,REVIEW
+Women Gallery Slab,Column 12.5 -4.5,0.225,0.45,0.15,INTENTIONAL (embedded)
+Women Gallery Slab,Column 12.5 4.5,0.225,0.45,0.15,INTENTIONAL (embedded)
+Qibla Wall,Column 22.0 -8.0,0.2,0.2,4.65,INTENTIONAL (embedded)
+Qibla Wall,Column 22.0 -4.5,0.2,0.4,4.65,INTENTIONAL (embedded)
+Qibla Wall,Column 22.0 4.5,0.2,0.4,4.65,INTENTIONAL (embedded)
+Qibla Wall,Column 22.0 8.0,0.2,0.2,4.65,INTENTIONAL (embedded)
+South Wall,North Wall,0.375,0.375,4.65,REVIEW
+South Wall,Entrance Wall,0.175,16,4.65,REVIEW
+South Wall,Column 8.0 -8.0,0.2,0.2,4.65,INTENTIONAL (embedded)
+South Wall,Column 8.0 -4.5,0.2,0.4,4.65,INTENTIONAL (embedded)
+South Wall,Column 8.0 4.5,0.2,0.4,4.65,INTENTIONAL (embedded)
+South Wall,Column 8.0 8.0,0.2,0.2,4.65,INTENTIONAL (embedded)
+North Wall,Entrance Wall,0.175,0.375,4.65,REVIEW
+North Wall,Column 8.0 8.0,0.2,0.4,4.65,INTENTIONAL (embedded)
+Entrance Wall,Column 8.0 -8.0,0.375,0.2,4.65,INTENTIONAL (embedded)
+Entrance Wall,Column 8.0 -4.5,0.375,0.4,4.65,INTENTIONAL (embedded)
+Entrance Wall,Column 8.0 4.5,0.375,0.4,4.65,INTENTIONAL (embedded)
+Entrance Wall,Column 8.0 8.0,0.375,0.2,4.65,INTENTIONAL (embedded)

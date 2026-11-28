@@ -1,0 +1,184 @@
+{
+  "note": "Neutral geometry/load model for import into ETABS/STAAD/SAP2000. NOT a native file.",
+  "designer": "S M Nazmuz Sakib",
+  "units": "m, kN",
+  "nodes": [
+    {
+      "id": "N1",
+      "x": 16.5,
+      "y": -8.0,
+      "z": 0.0,
+      "fix": "fixed",
+      "bay": "transverse frame at u=16.5"
+    },
+    {
+      "id": "N5",
+      "x": 16.5,
+      "y": -8.0,
+      "z": 5.4,
+      "fix": "free",
+      "bay": "transverse frame at u=16.5"
+    },
+    {
+      "id": "N2",
+      "x": 16.5,
+      "y": -4.5,
+      "z": 0.0,
+      "fix": "fixed",
+      "bay": "transverse frame at u=16.5"
+    },
+    {
+      "id": "N6",
+      "x": 16.5,
+      "y": -4.5,
+      "z": 5.4,
+      "fix": "free",
+      "bay": "transverse frame at u=16.5"
+    },
+    {
+      "id": "N3",
+      "x": 16.5,
+      "y": 4.5,
+      "z": 0.0,
+      "fix": "fixed",
+      "bay": "transverse frame at u=16.5"
+    },
+    {
+      "id": "N7",
+      "x": 16.5,
+      "y": 4.5,
+      "z": 5.4,
+      "fix": "free",
+      "bay": "transverse frame at u=16.5"
+    },
+    {
+      "id": "N4",
+      "x": 16.5,
+      "y": 8.0,
+      "z": 0.0,
+      "fix": "fixed",
+      "bay": "transverse frame at u=16.5"
+    },
+    {
+      "id": "N8",
+      "x": 16.5,
+      "y": 8.0,
+      "z": 5.4,
+      "fix": "free",
+      "bay": "transverse frame at u=16.5"
+    }
+  ],
+  "elements": [
+    {
+      "id": "C1",
+      "type": "column",
+      "n1": "N1",
+      "n2": "N5",
+      "section": "450x450",
+      "E_kN_m2": 22000000.0,
+      "A_m2": 0.2025,
+      "I_m4": 0.003417
+    },
+    {
+      "id": "C2",
+      "type": "column",
+      "n1": "N2",
+      "n2": "N6",
+      "section": "450x450",
+      "E_kN_m2": 22000000.0,
+      "A_m2": 0.2025,
+      "I_m4": 0.003417
+    },
+    {
+      "id": "C3",
+      "type": "column",
+      "n1": "N3",
+      "n2": "N7",
+      "section": "450x450",
+      "E_kN_m2": 22000000.0,
+      "A_m2": 0.2025,
+      "I_m4": 0.003417
+    },
+    {
+      "id": "C4",
+      "type": "column",
+      "n1": "N4",
+      "n2": "N8",
+      "section": "450x450",
+      "E_kN_m2": 22000000.0,
+      "A_m2": 0.2025,
+      "I_m4": 0.003417
+    },
+    {
+      "id": "B1",
+      "type": "beam",
+      "n1": "N5",
+      "n2": "N6",
+      "section": "230x450",
+      "E_kN_m2": 22000000.0,
+      "A_m2": 0.1035,
+      "I_m4": 0.001746,
+      "udl_kN_m": 16.2
+    },
+    {
+      "id": "B2",
+      "type": "beam",
+      "n1": "N6",
+      "n2": "N7",
+      "section": "230x450",
+      "E_kN_m2": 22000000.0,
+      "A_m2": 0.1035,
+      "I_m4": 0.001746,
+      "udl_kN_m": 16.2
+    },
+    {
+      "id": "B3",
+      "type": "beam",
+      "n1": "N7",
+      "n2": "N8",
+      "section": "230x450",
+      "E_kN_m2": 22000000.0,
+      "A_m2": 0.1035,
+      "I_m4": 0.001746,
+      "udl_kN_m": 16.2
+    }
+  ],
+  "loads": [
+    {
+      "node": "N5",
+      "direction": "global X (wind)",
+      "value_kN": 5.0
+    },
+    {
+      "node": "N6",
+      "direction": "global X (wind)",
+      "value_kN": 5.0
+    },
+    {
+      "node": "N7",
+      "direction": "global X (wind)",
+      "value_kN": 5.0
+    },
+    {
+      "node": "N8",
+      "direction": "global X (wind)",
+      "value_kN": 5.0
+    },
+    {
+      "case": "D",
+      "description": "self weight + 1.0 kN/m2 finishes"
+    },
+    {
+      "case": "L",
+      "description": "prayer hall 2.0 / gallery 3.0 / roof 1.5 kN/m2"
+    },
+    {
+      "case": "W",
+      "description": "basic wind approx 44 m/s - verify BNBC 2020"
+    },
+    {
+      "case": "E",
+      "description": "seismic zone II (moderate) - full analysis required"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+SYSTEM(2k)
+* Generated concept model - Designer: S M Nazmuz Sakib
+* Text exchange template: validate against your CSI software version before import.
+* Units: kN, m, deg C.
+*
+* SLAB / FOOTING MODEL - SIMPLIFIED
+MATERIAL  1  CONC  20  25  2.2E+007
+SLAB  1  150  1
+* FOOTING SUPPORTS
+POINT
+  1  12.5  -4.5  0.0
+  2  12.5  4.5  0.0
+  3  16.5  -4.5  0.0
+  4  16.5  4.5  0.0
+  5  20.5  -4.5  0.0
+  6  20.5  4.5  0.0
+  7  8  -8  0.0
+  8  8  8  0.0
+  9  22  -8  0.0
+  10  22  8  0.0
+* FOUNDATION SPRINGS (kips/ft equivalent placeholder)
+SPRING
+  1  Z  150000
+  2  Z  150000
+  3  Z  150000
+  4  Z  150000
+  5  Z  150000
+  6  Z  150000
+  7  Z  150000
+  8  Z  150000
+  9  Z  150000
+  10  Z  150000
+* LOAD CASES
+LOADCASE  1  DEAD  DEAD  0  0
+LOADCASE  2  LIVE  LIVE  0  0
+* END

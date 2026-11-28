@@ -1,0 +1,526 @@
+ a KNOT was generated in node           21
+
+ a KNOT was generated in node           22
+
+ a KNOT was generated in node           23
+
+ a KNOT was generated in node           24
+
+ a KNOT was generated in node           25
+
+ a KNOT was generated in node           26
+
+ a KNOT was generated in node           27
+
+ a KNOT was generated in node           28
+
+ a KNOT was generated in node           29
+
+ a KNOT was generated in node           30
+
+ a KNOT was generated in node           31
+
+ a KNOT was generated in node           32
+
+ a KNOT was generated in node           33
+
+ a KNOT was generated in node           34
+
+ a KNOT was generated in node           35
+
+ a KNOT was generated in node           36
+
+ a KNOT was generated in node           37
+
+ a KNOT was generated in node           38
+
+ a KNOT was generated in node           39
+
+ a KNOT was generated in node           40
+
+ ELEMENT            1 with label "B31    R" and with nodes:
+          6         26
+  is expanded into a "C3D8I BR" element with topology:
+         81        451        452         82         84        454        453         83          0          0
+          0
+
+ ELEMENT            2 with label "B31    R" and with nodes:
+          7         27
+  is expanded into a "C3D8I BR" element with topology:
+         89        501        502         90         92        504        503         91          0          0
+          0
+
+ ELEMENT            3 with label "B31    R" and with nodes:
+         10         30
+  is expanded into a "C3D8I BR" element with topology:
+        113        651        652        114        116        654        653        115          0          0
+          0
+
+ ELEMENT            4 with label "B31    R" and with nodes:
+         11         31
+  is expanded into a "C3D8I BR" element with topology:
+        121        701        702        122        124        704        703        123          0          0
+          0
+
+ ELEMENT            5 with label "B31    R" and with nodes:
+         14         34
+  is expanded into a "C3D8I BR" element with topology:
+        145        851        852        146        148        854        853        147          0          0
+          0
+
+ ELEMENT            6 with label "B31    R" and with nodes:
+         15         35
+  is expanded into a "C3D8I BR" element with topology:
+        153        901        902        154        156        904        903        155          0          0
+          0
+
+ ELEMENT            7 with label "B31    R" and with nodes:
+          1         21
+  is expanded into a "C3D8I BR" element with topology:
+         41        201        202         42         44        204        203         43          0          0
+          0
+
+ ELEMENT            8 with label "B31    R" and with nodes:
+          2         22
+  is expanded into a "C3D8I BR" element with topology:
+         49        251        252         50         52        254        253         51          0          0
+          0
+
+ ELEMENT            9 with label "B31    R" and with nodes:
+          3         23
+  is expanded into a "C3D8I BR" element with topology:
+         57        301        302         58         60        304        303         59          0          0
+          0
+
+ ELEMENT           10 with label "B31    R" and with nodes:
+          4         24
+  is expanded into a "C3D8I BR" element with topology:
+         65        351        352         66         68        354        353         67          0          0
+          0
+
+ ELEMENT           11 with label "B31    R" and with nodes:
+          5         25
+  is expanded into a "C3D8I BR" element with topology:
+         73        401        402         74         76        404        403         75          0          0
+          0
+
+ ELEMENT           12 with label "B31    R" and with nodes:
+          8         28
+  is expanded into a "C3D8I BR" element with topology:
+         97        551        552         98        100        554        553         99          0          0
+          0
+
+ ELEMENT           13 with label "B31    R" and with nodes:
+          9         29
+  is expanded into a "C3D8I BR" element with topology:
+        105        601        602        106        108        604        603        107          0          0
+          0
+
+ ELEMENT           14 with label "B31    R" and with nodes:
+         12         32
+  is expanded into a "C3D8I BR" element with topology:
+        129        751        752        130        132        754        753        131          0          0
+          0
+
+ ELEMENT           15 with label "B31    R" and with nodes:
+         13         33
+  is expanded into a "C3D8I BR" element with topology:
+        137        801        802        138        140        804        803        139          0          0
+          0
+
+ ELEMENT           16 with label "B31    R" and with nodes:
+         16         36
+  is expanded into a "C3D8I BR" element with topology:
+        161        951        952        162        164        954        953        163          0          0
+          0
+
+ ELEMENT           17 with label "B31    R" and with nodes:
+         17         37
+  is expanded into a "C3D8I BR" element with topology:
+        169       1001       1002        170        172       1004       1003        171          0          0
+          0
+
+ ELEMENT           18 with label "B31    R" and with nodes:
+         18         38
+  is expanded into a "C3D8I BR" element with topology:
+        177       1051       1052        178        180       1054       1053        179          0          0
+          0
+
+ ELEMENT           19 with label "B31    R" and with nodes:
+         19         39
+  is expanded into a "C3D8I BR" element with topology:
+        185       1101       1102        186        188       1104       1103        187          0          0
+          0
+
+ ELEMENT           20 with label "B31    R" and with nodes:
+         20         40
+  is expanded into a "C3D8I BR" element with topology:
+        193       1151       1152        194        196       1154       1153        195          0          0
+          0
+
+ ELEMENT           21 with label "B31    R" and with nodes:
+         21         25
+  is expanded into a "C3D8I BR" element with topology:
+        209        409        410        210        212        412        411        211          0          0
+          0
+
+ ELEMENT           22 with label "B31    R" and with nodes:
+         25         29
+  is expanded into a "C3D8I BR" element with topology:
+        409        609        610        410        412        612        611        411          0          0
+          0
+
+ ELEMENT           23 with label "B31    R" and with nodes:
+         29         33
+  is expanded into a "C3D8I BR" element with topology:
+        609        809        810        610        612        812        811        611          0          0
+          0
+
+ ELEMENT           24 with label "B31    R" and with nodes:
+         33         37
+  is expanded into a "C3D8I BR" element with topology:
+        809       1009       1010        810        812       1012       1011        811          0          0
+          0
+
+ ELEMENT           25 with label "B31    R" and with nodes:
+         22         26
+  is expanded into a "C3D8I BR" element with topology:
+        259        459        460        260        262        462        461        261          0          0
+          0
+
+ ELEMENT           26 with label "B31    R" and with nodes:
+         26         30
+  is expanded into a "C3D8I BR" element with topology:
+        459        659        660        460        462        662        661        461          0          0
+          0
+
+ ELEMENT           27 with label "B31    R" and with nodes:
+         30         34
+  is expanded into a "C3D8I BR" element with topology:
+        659        859        860        660        662        862        861        661          0          0
+          0
+
+ ELEMENT           28 with label "B31    R" and with nodes:
+         34         38
+  is expanded into a "C3D8I BR" element with topology:
+        859       1059       1060        860        862       1062       1061        861          0          0
+          0
+
+ ELEMENT           29 with label "B31    R" and with nodes:
+         23         27
+  is expanded into a "C3D8I BR" element with topology:
+        309        509        510        310        312        512        511        311          0          0
+          0
+
+ ELEMENT           30 with label "B31    R" and with nodes:
+         27         31
+  is expanded into a "C3D8I BR" element with topology:
+        509        709        710        510        512        712        711        511          0          0
+          0
+
+ ELEMENT           31 with label "B31    R" and with nodes:
+         31         35
+  is expanded into a "C3D8I BR" element with topology:
+        709        909        910        710        712        912        911        711          0          0
+          0
+
+ ELEMENT           32 with label "B31    R" and with nodes:
+         35         39
+  is expanded into a "C3D8I BR" element with topology:
+        909       1109       1110        910        912       1112       1111        911          0          0
+          0
+
+ ELEMENT           33 with label "B31    R" and with nodes:
+         24         28
+  is expanded into a "C3D8I BR" element with topology:
+        359        559        560        360        362        562        561        361          0          0
+          0
+
+ ELEMENT           34 with label "B31    R" and with nodes:
+         28         32
+  is expanded into a "C3D8I BR" element with topology:
+        559        759        760        560        562        762        761        561          0          0
+          0
+
+ ELEMENT           35 with label "B31    R" and with nodes:
+         32         36
+  is expanded into a "C3D8I BR" element with topology:
+        759        959        960        760        762        962        961        761          0          0
+          0
+
+ ELEMENT           36 with label "B31    R" and with nodes:
+         36         40
+  is expanded into a "C3D8I BR" element with topology:
+        959       1159       1160        960        962       1162       1161        961          0          0
+          0
+
+ ELEMENT           37 with label "B31    R" and with nodes:
+         21         22
+  is expanded into a "C3D8I BR" element with topology:
+        217        267        268        218        220        270        269        219          0          0
+          0
+
+ ELEMENT           38 with label "B31    R" and with nodes:
+         22         23
+  is expanded into a "C3D8I BR" element with topology:
+        267        317        318        268        270        320        319        269          0          0
+          0
+
+ ELEMENT           39 with label "B31    R" and with nodes:
+         23         24
+  is expanded into a "C3D8I BR" element with topology:
+        317        367        368        318        320        370        369        319          0          0
+          0
+
+ ELEMENT           40 with label "B31    R" and with nodes:
+         25         26
+  is expanded into a "C3D8I BR" element with topology:
+        417        467        468        418        420        470        469        419          0          0
+          0
+
+ ELEMENT           41 with label "B31    R" and with nodes:
+         26         27
+  is expanded into a "C3D8I BR" element with topology:
+        467        517        518        468        470        520        519        469          0          0
+          0
+
+ ELEMENT           42 with label "B31    R" and with nodes:
+         27         28
+  is expanded into a "C3D8I BR" element with topology:
+        517        567        568        518        520        570        569        519          0          0
+          0
+
+ ELEMENT           43 with label "B31    R" and with nodes:
+         29         30
+  is expanded into a "C3D8I BR" element with topology:
+        617        667        668        618        620        670        669        619          0          0
+          0
+
+ ELEMENT           44 with label "B31    R" and with nodes:
+         30         31
+  is expanded into a "C3D8I BR" element with topology:
+        667        717        718        668        670        720        719        669          0          0
+          0
+
+ ELEMENT           45 with label "B31    R" and with nodes:
+         31         32
+  is expanded into a "C3D8I BR" element with topology:
+        717        767        768        718        720        770        769        719          0          0
+          0
+
+ ELEMENT           46 with label "B31    R" and with nodes:
+         33         34
+  is expanded into a "C3D8I BR" element with topology:
+        817        867        868        818        820        870        869        819          0          0
+          0
+
+ ELEMENT           47 with label "B31    R" and with nodes:
+         34         35
+  is expanded into a "C3D8I BR" element with topology:
+        867        917        918        868        870        920        919        869          0          0
+          0
+
+ ELEMENT           48 with label "B31    R" and with nodes:
+         35         36
+  is expanded into a "C3D8I BR" element with topology:
+        917        967        968        918        920        970        969        919          0          0
+          0
+
+ ELEMENT           49 with label "B31    R" and with nodes:
+         37         38
+  is expanded into a "C3D8I BR" element with topology:
+       1017       1067       1068       1018       1020       1070       1069       1019          0          0
+          0
+
+ ELEMENT           50 with label "B31    R" and with nodes:
+         38         39
+  is expanded into a "C3D8I BR" element with topology:
+       1067       1117       1118       1068       1070       1120       1119       1069          0          0
+          0
+
+ ELEMENT           51 with label "B31    R" and with nodes:
+         39         40
+  is expanded into a "C3D8I BR" element with topology:
+       1117       1167       1168       1118       1120       1170       1169       1119          0          0
+          0
+
+ a MEAN ROTATION MPC was generated in node            1
+                 about the axis (   1.0000000000000000      ,   0.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node            1
+                 about the axis (   0.0000000000000000      ,   1.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node            1
+                 about the axis (   0.0000000000000000      ,   0.0000000000000000      ,   1.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node            2
+                 about the axis (   1.0000000000000000      ,   0.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node            2
+                 about the axis (   0.0000000000000000      ,   1.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node            2
+                 about the axis (   0.0000000000000000      ,   0.0000000000000000      ,   1.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node            3
+                 about the axis (   1.0000000000000000      ,   0.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node            3
+                 about the axis (   0.0000000000000000      ,   1.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node            3
+                 about the axis (   0.0000000000000000      ,   0.0000000000000000      ,   1.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node            4
+                 about the axis (   1.0000000000000000      ,   0.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node            4
+                 about the axis (   0.0000000000000000      ,   1.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node            4
+                 about the axis (   0.0000000000000000      ,   0.0000000000000000      ,   1.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node            5
+                 about the axis (   1.0000000000000000      ,   0.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node            5
+                 about the axis (   0.0000000000000000      ,   1.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node            5
+                 about the axis (   0.0000000000000000      ,   0.0000000000000000      ,   1.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node            6
+                 about the axis (   1.0000000000000000      ,   0.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node            6
+                 about the axis (   0.0000000000000000      ,   1.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node            6
+                 about the axis (   0.0000000000000000      ,   0.0000000000000000      ,   1.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node            7
+                 about the axis (   1.0000000000000000      ,   0.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node            7
+                 about the axis (   0.0000000000000000      ,   1.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node            7
+                 about the axis (   0.0000000000000000      ,   0.0000000000000000      ,   1.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node            8
+                 about the axis (   1.0000000000000000      ,   0.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node            8
+                 about the axis (   0.0000000000000000      ,   1.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node            8
+                 about the axis (   0.0000000000000000      ,   0.0000000000000000      ,   1.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node            9
+                 about the axis (   1.0000000000000000      ,   0.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node            9
+                 about the axis (   0.0000000000000000      ,   1.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node            9
+                 about the axis (   0.0000000000000000      ,   0.0000000000000000      ,   1.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node           10
+                 about the axis (   1.0000000000000000      ,   0.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node           10
+                 about the axis (   0.0000000000000000      ,   1.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node           10
+                 about the axis (   0.0000000000000000      ,   0.0000000000000000      ,   1.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node           11
+                 about the axis (   1.0000000000000000      ,   0.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node           11
+                 about the axis (   0.0000000000000000      ,   1.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node           11
+                 about the axis (   0.0000000000000000      ,   0.0000000000000000      ,   1.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node           12
+                 about the axis (   1.0000000000000000      ,   0.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node           12
+                 about the axis (   0.0000000000000000      ,   1.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node           12
+                 about the axis (   0.0000000000000000      ,   0.0000000000000000      ,   1.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node           13
+                 about the axis (   1.0000000000000000      ,   0.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node           13
+                 about the axis (   0.0000000000000000      ,   1.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node           13
+                 about the axis (   0.0000000000000000      ,   0.0000000000000000      ,   1.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node           14
+                 about the axis (   1.0000000000000000      ,   0.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node           14
+                 about the axis (   0.0000000000000000      ,   1.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node           14
+                 about the axis (   0.0000000000000000      ,   0.0000000000000000      ,   1.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node           15
+                 about the axis (   1.0000000000000000      ,   0.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node           15
+                 about the axis (   0.0000000000000000      ,   1.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node           15
+                 about the axis (   0.0000000000000000      ,   0.0000000000000000      ,   1.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node           16
+                 about the axis (   1.0000000000000000      ,   0.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node           16
+                 about the axis (   0.0000000000000000      ,   1.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node           16
+                 about the axis (   0.0000000000000000      ,   0.0000000000000000      ,   1.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node           17
+                 about the axis (   1.0000000000000000      ,   0.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node           17
+                 about the axis (   0.0000000000000000      ,   1.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node           17
+                 about the axis (   0.0000000000000000      ,   0.0000000000000000      ,   1.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node           18
+                 about the axis (   1.0000000000000000      ,   0.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node           18
+                 about the axis (   0.0000000000000000      ,   1.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node           18
+                 about the axis (   0.0000000000000000      ,   0.0000000000000000      ,   1.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node           19
+                 about the axis (   1.0000000000000000      ,   0.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node           19
+                 about the axis (   0.0000000000000000      ,   1.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node           19
+                 about the axis (   0.0000000000000000      ,   0.0000000000000000      ,   1.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node           20
+                 about the axis (   1.0000000000000000      ,   0.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node           20
+                 about the axis (   0.0000000000000000      ,   1.0000000000000000      ,   0.0000000000000000      )
+
+ a MEAN ROTATION MPC was generated in node           20
+                 about the axis (   0.0000000000000000      ,   0.0000000000000000      ,   1.0000000000000000      )
+
