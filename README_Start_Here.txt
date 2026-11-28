@@ -5,8 +5,8 @@ GITHUB REPOSITORY
 https://github.com/Sakibpedia/purana-dhaka-jami-mosque-design
 
 START HERE
-Open Design_Report.pdf, or the compiled Mosque_Complete_Design_Book.pdf.
-The book has 32 pages and contains the reports, all drawing sheets and the previews.
+Open Full_Building_Design_Book.pdf. It has 40 pages and contains the full building design, all reports, all drawing sheets and the previews.
+Full_Building_Design.txt is the plain text master document. Full_Building_Design.html and Full_Building_Design.pdf are the same document in other formats.
 Software_Alternatives.txt explains which free tools were used instead of the paid ones.
 
 STATUS OF THIS WORK
@@ -22,6 +22,11 @@ Each sheet is supplied as DWG, DXF, PDF and PNG. The DWG files were converted wi
 05 Sections: Section A A along the Qibla axis and Section B B across the hall
 06 Structural Set Out: column grid, footings, beams and structural notes
 07 Typical Details: mihrab, arched window, dome, stair and wudu details
+A-008 Door Window and Joinery Details: doors, windows, jaali and mihrab tile panel
+M-001 Plumbing and Drainage: wudu supply, drainage, manholes and rainwater tank
+E-001 Electrical and Lighting: distribution board, light points, switches and conduits
+F-001 Fire Safety and Egress: extinguishers, escape route and emergency lights
+L-001 Landscape and Site Development: paving, shade trees and drainage
 08 3D View Entrance.png: axonometric view from the entrance side
 09 3D View Aerial.png: aerial view from the Qibla side
 
@@ -50,6 +55,9 @@ Technical_Specifications.docx and .pdf: concrete, steel, formwork, masonry and f
 Structural/BBS_Bar_Bending_Schedule.xlsx: bar marks, shapes, lengths and weights
 Structural/Structural_BOQ.xlsx: indicative quantities
 Structural/Component_Checks.xlsx: slab, column, footing, minaret and stair checks
+Door_Window_Schedule.xlsx: all doors, windows and jaali panels
+Finishes_Schedule.xlsx: internal and external finishes by element
+MEP_BOQ.xlsx: plumbing, electrical, fire and landscape quantities
 Analysis/Load_Calculations.xlsx: dead, live, wind and seismic loads with combinations
 Analysis/Setout_Coordinates.csv: grid coordinates for setting out on site
 

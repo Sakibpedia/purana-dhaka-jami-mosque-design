@@ -42,6 +42,9 @@ make_report_html.py builds the HTML view from the plain text report.
 make_docx.py builds the structural calculation report in Word format.
 make_loads_specs.py builds the load workbook, the set out coordinates and the technical specifications.
 make_spreadsheets.py builds the bar bending schedule, the bill of quantities and the component checks.
-make_book.py compiles the complete PDF book.
+make_mep.py builds the plumbing, electrical, fire safety, landscape and joinery sheets.
+make_schedules.py builds the door and window, finishes and MEP schedules.
+make_full_doc.py builds the HTML view of the full building design document.
+make_book.py compiles the full building design PDF book.
 
 The final plain text report template is report_text.txt. Running make_report.py then make_report_html.py restores Design_Report.md and Design_Report.html.

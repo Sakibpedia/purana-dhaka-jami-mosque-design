@@ -1,0 +1,80 @@
+FULL BUILDING DESIGN PACKAGE
+PURANA DHAKA JAMI MOSQUE
+DESIGNER: S M NAZMUZ SAKIB
+
+STATUS
+This is a complete preliminary building design. It covers architecture, structure, services, landscape, schedules, analysis models and reports. It is not stamped, not signed and not for construction. A licensed architect and structural engineer must review it, survey the site, test the soil and complete the BNBC 2020 checks before any work starts.
+
+DESIGN SUMMARY
+The building is a neighbourhood Jami mosque on an assumed plot of 44 metres by 34 metres in Purana Dhaka. The Qibla bearing is 277.66 degrees from true north. The main prayer hall is 14 metres by 16 metres with a dome, mihrab and minbar. An open courtyard of the same size sits in front of the hall. There is a women's gallery at plus 3.60 metres, a 27 metre minaret, a 3 metre entrance portico, a wudu block with eight taps, toilets, a guard room and a fountain. Covered area is about 370 square metres and site coverage is about 25 percent. The design responds to the hot humid climate with courtyard ventilation, jaali screens, deep shade, high walls and a raised plinth.
+
+DRAWINGS IN THE PROJECT ROOT
+01 Site Plan, supplied as DWG, DXF, PDF and PNG.
+02 Ground Floor Plan, supplied as DWG, DXF, PDF and PNG.
+03 Gallery and Roof Plan, supplied as DWG, DXF, PDF and PNG.
+04 Elevations, supplied as DWG, DXF, PDF and PNG.
+05 Sections, supplied as DWG, DXF, PDF and PNG.
+06 Structural Set Out, supplied as DWG, DXF, PDF and PNG.
+07 Typical Details, supplied as DWG, DXF, PDF and PNG.
+08 3D View Entrance, PNG.
+09 3D View Aerial, PNG.
+A-008 Door Window and Joinery Details, supplied as DXF, PDF and PNG.
+M-001 Plumbing and Drainage, supplied as DXF, PDF and PNG.
+E-001 Electrical and Lighting, supplied as DXF, PDF and PNG.
+F-001 Fire Safety and Egress, supplied as DXF, PDF and PNG.
+L-001 Landscape and Site Development, supplied as DXF, PDF and PNG.
+
+STRUCTURAL SHEETS IN THE STRUCTURAL FOLDER
+S-001 General notes and legends.
+S-002 Typical standard details.
+S-100 Foundation and substructure plan.
+S-101 Foundation schedules and sections.
+S-200 Floor framing and slab plan.
+S-300 Column layout and schedules.
+S-400 Beam elevations and schedules.
+S-500 Miscellaneous and special details.
+Each structural sheet is supplied as DWG, DXF and PDF.
+
+MODELS
+10 FreeCAD 3D model, editable.
+11 STEP exchange model.
+12 IFC2X3 simplified exchange model.
+13 IFC2X3 geometry model with extruded slabs, walls, columns, dome drum and minaret.
+
+REPORTS AND BOOKS
+Design_Report.md, Design_Report.html and Design_Report.pdf explain the architectural concept, Qibla calculation, areas and structural basis.
+Structural_Design_Calculation_Report.docx and .pdf contain the design basis report, load cases, analysis results and member checks.
+Technical_Specifications.docx and .pdf cover concrete, reinforcement, formwork, masonry, plaster, waterproofing and finishes.
+Software_Alternatives.txt explains which open source programs replaced the paid ones.
+Mosque_Complete_Design_Book.pdf is the bound set of the earlier reports and sheets.
+Full_Building_Design_Book.pdf is the bound set including the services sheets and schedules.
+Full_Building_Design.html and Full_Building_Design.pdf are the plain text version of this document.
+
+SCHEDULES AND CALCULATIONS
+BBS_Bar_Bending_Schedule.xlsx gives bar marks, shapes, lengths and steel weights.
+Structural_BOQ.xlsx gives indicative structural quantities.
+Component_Checks.xlsx gives slab, column, footing, minaret and stair checks.
+Door_Window_Schedule.xlsx lists all doors, windows and jaali panels.
+Finishes_Schedule.xlsx lists internal and external finishes by element.
+MEP_BOQ.xlsx lists plumbing, electrical, fire and landscape quantities.
+Load_Calculations.xlsx gives dead, live, wind and seismic loads with five load combinations.
+Setout_Coordinates.csv gives local and site coordinates for setting out.
+
+ANALYSIS FILES
+Neutral_Analysis_Model.json and .csv hold the neutral geometry and loads.
+Frame_Analysis_Results.csv is a two dimensional frame check.
+Analysis_3D_Results.csv and Analysis_3D_Summary.xlsx hold the three dimensional stiffness and modal results.
+CalculiX_Model.inp and CalculiX_Results.csv are the executed finite element deck and results.
+OpenSees_Model.py and OpenSees_Results.csv are the OpenSees deck and results.
+STAAD_Model.std is a STAAD command deck.
+SAP2000_Model.s2k, ETABS_Model.e2k and SAFE_Model.f2k are CSI text templates.
+Clash_Report.csv and .html list the IFC bounding box clashes.
+
+SOURCE SCRIPTS
+Every script used to prepare the package is in the Source_Scripts folder with its own plain text Readme.txt.
+
+HOW TO USE THIS PACKAGE
+Open Full_Building_Design_Book.pdf for the whole set in one file. Use the DWG files in LibreCAD or any CAD program for editing. Use FreeCAD for the editable three dimensional model. Use the spreadsheets for quantities and checks. Use the analysis decks as a starting point for a licensed engineer's own model.
+
+GITHUB REPOSITORY
+https://github.com/Sakibpedia/purana-dhaka-jami-mosque-design
