@@ -1,6 +1,9 @@
 PURANA DHAKA JAMI MOSQUE DESIGN PACKAGE
 DESIGNER: S M NAZMUZ SAKIB
 
+GITHUB REPOSITORY
+https://github.com/Sakibpedia/purana-dhaka-jami-mosque-design
+
 START HERE
 Open Design_Report.pdf, or the compiled Mosque_Complete_Design_Book.pdf.
 The book has 32 pages and contains the reports, all drawing sheets and the previews.
